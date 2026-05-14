@@ -1,0 +1,84 @@
+[
+  {
+    "id": 1,
+    "title": "Weeknight Pasta",
+    "tags": ["pasta", "quick", "vegetarian"],
+    "servings": 4,
+    "minutes": 25,
+    "ingredients": [
+      "400g spaghetti",
+      "3 cloves garlic",
+      "olive oil",
+      "chili flakes",
+      "parsley",
+      "parmesan"
+    ],
+    "steps": [
+      "Boil salted water. Cook pasta to al dente.",
+      "Warm olive oil with sliced garlic and chili flakes until fragrant.",
+      "Toss pasta in the oil with a splash of pasta water.",
+      "Finish with parsley and parmesan."
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Sheet-Pan Salmon",
+    "tags": ["fish", "quick", "gluten-free"],
+    "servings": 2,
+    "minutes": 20,
+    "ingredients": [
+      "2 salmon filets",
+      "1 lemon",
+      "broccoli",
+      "olive oil",
+      "salt",
+      "pepper"
+    ],
+    "steps": [
+      "Heat oven to 425F.",
+      "Toss broccoli with oil and salt on a sheet pan.",
+      "Place salmon on the pan, top with lemon slices.",
+      "Roast 12-14 minutes."
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Chickpea Curry",
+    "tags": ["vegan", "pantry", "one-pot"],
+    "servings": 4,
+    "minutes": 35,
+    "ingredients": [
+      "2 cans chickpeas",
+      "1 can coconut milk",
+      "1 onion",
+      "ginger",
+      "garlic",
+      "curry powder",
+      "tomato paste"
+    ],
+    "steps": [
+      "Sweat onion, ginger, garlic in oil.",
+      "Add curry powder and tomato paste, bloom one minute.",
+      "Add chickpeas and coconut milk. Simmer 20 minutes.",
+      "Season and serve over rice."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Morning Oats",
+    "tags": ["breakfast", "quick", "vegetarian"],
+    "servings": 1,
+    "minutes": 8,
+    "ingredients": [
+      "1/2 cup rolled oats",
+      "1 cup milk",
+      "banana",
+      "honey",
+      "cinnamon"
+    ],
+    "steps": [
+      "Simmer oats in milk 5 minutes.",
+      "Top with sliced banana, honey, cinnamon."
+    ]
+  }
+]

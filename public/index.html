@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Recipe Box</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+      h1 { margin-bottom: 0.25rem; }
+      .recipe { border: 1px solid #ddd; border-radius: 6px; padding: 1rem; margin: 0.75rem 0; }
+      .tags { color: #666; font-size: 0.9rem; }
+      .meta { color: #888; font-size: 0.85rem; }
+      input { padding: 0.5rem; font-size: 1rem; width: 100%; box-sizing: border-box; }
+    </style>
+  </head>
+  <body>
+    <h1>Recipe Box</h1>
+    <input id="q" placeholder="search recipes..." />
+    <div id="list"></div>
+    <script>
+      async function load(query) {
+        const url = query ? `/api/recipes?q=${encodeURIComponent(query)}` : '/api/recipes';
+        const res = await fetch(url);
+        const recipes = await res.json();
+        const list = document.getElementById('list');
+        list.innerHTML = recipes.map(r => `
+          <div class="recipe">
+            <div><strong>${r.title}</strong></div>
+            <div class="tags">${r.tags.join(' · ')}</div>
+            <div class="meta">${r.minutes} min · serves ${r.servings}</div>
+          </div>
+        `).join('');
+      }
+      document.getElementById('q').addEventListener('input', e => load(e.target.value));
+      load('');
+    </script>
+  </body>
+</html>
